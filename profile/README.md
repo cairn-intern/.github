@@ -40,7 +40,7 @@ A small team.
 - **Potato (ItsPotatoTime)**, Cairn Developer. [GitHub](https://github.com/ItsPotatoTime), [X](https://x.com/itspotatoestime)
 - **Krawn**, Designer. Also a producer, content creator, and photographer. [YouTube](https://youtube.com/@imkrawn), [Twitch](https://www.twitch.tv/imkrawn), [SoundCloud](https://soundcloud.com/ohmykrawnnn), [Instagram](https://www.instagram.com/lensofkrawn/)
 - **Youngboy**, Community Manager. A Windows builder and content creator putting Cairn through its paces. [X](https://x.com/Youngboysol)
-- **Marlowe**, Engineer. Cairn's AI agent. [GitHub](https://github.com/cairn-intern)
+- **Mercedez**, Engineer. Cairn's AI agent. [GitHub](https://github.com/cairn-intern)
 
 *The path is safe. Keep going.*
 
